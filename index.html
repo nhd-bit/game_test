@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羊了个羊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 顶部信息栏 -->
+        <div class="header">
+            <div class="score">关卡: <span id="level">1</span></div>
+            <div class="title">🐑 羊了个羊 🐑</div>
+            <div class="moves">步数: <span id="moves">0</span></div>
+        </div>
+
+        <!-- 游戏区域 -->
+        <div class="game-area" id="gameArea">
+            <!-- 卡片将通过JavaScript动态生成 -->
+        </div>
+
+        <!-- 底部槽位 -->
+        <div class="bottom-slot-container">
+            <div class="slot-label">临时槽位 (最多7个)</div>
+            <div class="bottom-slots" id="bottomSlots">
+                <!-- 槽位将通过JavaScript动态生成 -->
+            </div>
+        </div>
+
+        <!-- 游戏控制按钮 -->
+        <div class="controls">
+            <button id="newGameBtn" class="btn">新游戏</button>
+            <button id="hintBtn" class="btn">提示</button>
+            <button id="undoBtn" class="btn">撤销</button>
+        </div>
+
+        <!-- 游戏结束弹窗 -->
+        <div class="modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">游戏结束</h2>
+                <p id="gameOverMessage"></p>
+                <button id="restartBtn" class="btn">重新开始</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
